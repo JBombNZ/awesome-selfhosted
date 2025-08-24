@@ -1,0 +1,9 @@
+name: "GetPublicIP"
+website_url: "https://getpublicip.com/"
+description: "Get a dedicated public IP address delivered to your self-hosted home or office server"
+platforms:
+  - Linux
+  - Windows
+tags:
+  - Self-hosting Solutions
+depends_3rdparty: false
